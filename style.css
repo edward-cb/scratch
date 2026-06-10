@@ -85,6 +85,10 @@ body {
   grid-column: span 2;
 }
 
+.key-wide {
+  grid-column: span 4;
+}
+
 .history {
   margin-top: 16px;
   background: #1a1a26;
