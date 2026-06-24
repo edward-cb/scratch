@@ -87,6 +87,16 @@ function sqrt() {
   render();
 }
 
+function square() {
+  const value = parseFloat(current);
+  const result = value * value;
+  const formatted = formatResult(result);
+  pushHistory(`${value}² = ${formatted}`);
+  current = formatted;
+  resetNext = true;
+  render();
+}
+
 function compute(a, b, op) {
   switch (op) {
     case '+': return a + b;
@@ -137,6 +147,7 @@ document.querySelectorAll('.key').forEach((btn) => {
       case 'sign': return toggleSign();
       case 'percent': return percent();
       case 'sqrt': return sqrt();
+      case 'square': return square();
       case 'decimal': return inputDecimal();
       case 'equals': return equals();
     }
