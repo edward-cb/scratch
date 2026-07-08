@@ -20,4 +20,5 @@ Click the buttons, or use the keyboard:
 - `Enter` or `=` to evaluate
 - `Esc` or `C` to clear
 - `%` for percent
+- `√` for square root, `x²` for square
 - `Backspace` to delete the last digit
