@@ -6,6 +6,7 @@ A tiny vanilla-JS web calculator used as a sandbox for testing.
 
 - Basic arithmetic: `+`, `−`, `×`, `÷`
 - Unary operations: `+/-`, `%`, `√`, `x²`, `1/x`
+- Constants: `π`
 - History panel showing the last 5 calculations
 - Full keyboard support
 
