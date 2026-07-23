@@ -107,6 +107,12 @@ function reciprocal() {
   render();
 }
 
+function pi() {
+  current = formatResult(Math.PI);
+  resetNext = true;
+  render();
+}
+
 function compute(a, b, op) {
   switch (op) {
     case '+': return a + b;
@@ -159,6 +165,7 @@ document.querySelectorAll('.key').forEach((btn) => {
       case 'sqrt': return sqrt();
       case 'square': return square();
       case 'reciprocal': return reciprocal();
+      case 'pi': return pi();
       case 'decimal': return inputDecimal();
       case 'equals': return equals();
     }
