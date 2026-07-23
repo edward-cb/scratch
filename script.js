@@ -97,6 +97,16 @@ function square() {
   render();
 }
 
+function reciprocal() {
+  const value = parseFloat(current);
+  const result = value === 0 ? NaN : 1 / value;
+  const formatted = formatResult(result);
+  pushHistory(`1/${value} = ${formatted}`);
+  current = formatted;
+  resetNext = true;
+  render();
+}
+
 function compute(a, b, op) {
   switch (op) {
     case '+': return a + b;
@@ -148,6 +158,7 @@ document.querySelectorAll('.key').forEach((btn) => {
       case 'percent': return percent();
       case 'sqrt': return sqrt();
       case 'square': return square();
+      case 'reciprocal': return reciprocal();
       case 'decimal': return inputDecimal();
       case 'equals': return equals();
     }
