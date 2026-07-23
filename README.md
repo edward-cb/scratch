@@ -2,6 +2,13 @@
 
 A tiny vanilla-JS web calculator used as a sandbox for testing.
 
+## Features
+
+- Basic arithmetic: `+`, `−`, `×`, `÷`
+- Unary operations: `+/-`, `%`, `√`, `x²`
+- History panel showing the last 5 calculations
+- Full keyboard support
+
 ## Run
 
 Open `index.html` in a browser, or serve the folder:
