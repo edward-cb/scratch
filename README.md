@@ -5,7 +5,7 @@ A tiny vanilla-JS web calculator used as a sandbox for testing.
 ## Features
 
 - Basic arithmetic: `+`, `−`, `×`, `÷`
-- Unary operations: `+/-`, `%`, `√`, `x²`
+- Unary operations: `+/-`, `%`, `√`, `x²`, `1/x`
 - History panel showing the last 5 calculations
 - Full keyboard support
 
@@ -27,5 +27,5 @@ Click the buttons, or use the keyboard:
 - `Enter` or `=` to evaluate
 - `Esc` or `C` to clear
 - `%` for percent
-- `√` for square root, `x²` for square
+- `√` for square root, `x²` for square, `1/x` for reciprocal
 - `Backspace` to delete the last digit
